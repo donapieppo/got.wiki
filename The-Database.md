@@ -1,5 +1,3 @@
-# The database
-
 Two words about the database:
 
 ### Organizations
