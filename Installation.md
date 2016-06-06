@@ -1,13 +1,21 @@
+# Clone
+
 ```bash
 git clone git@github.com:donapieppo/got.git
 cd got
 bundle install
+```
 
+# Configuration
+
+```bash
 cp doc/got_example.rb config/initializers/got.rb
 ```
 
 change `config/initializers/got.rb` according to
 your needs.
+
+# Database
 
 Create the database `got` and `got_test` and
 set `GOT_DATABASE_PASSWORD` and
@@ -33,7 +41,6 @@ and some sample data (vendors like
 HP, Dell, Kyocera, printers like
 hp 4300)
 
-```
-rake got:load_vendors
-rake got:load_models
+```bash
+mysql got < doc/starting_vendors_toner_models_printer_models.sql
 ```
