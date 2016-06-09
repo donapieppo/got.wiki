@@ -6,11 +6,11 @@ Departments/Organizations/Bunkers, you name it.
 In my University are just organizational units each
 with its own money to buy toners.
 
-### vendors
+### Vendors
 
 Just a list of vendors (HP, Kyocera...)
 
-### printer_models and toner_models
+### Printer_models and toner_models
 
 Common to all organizations are `printer_models`:
 
@@ -69,7 +69,7 @@ note: vendor in PrinterModel or TonerModel
 do not have to be the same. Xerox for example
 makes toners for HP (compatible).
 
-### printers and toners
+### Printers and toners
 
 Every organization has a list of printers and toners.
 
@@ -101,6 +101,7 @@ Every organization has a list of printers and toners.
 | gift            | tinyint(1)       | YES  |     | NULL    |                |
 +-----------------+------------------+------+-----+---------+----------------+
 ```
+
 The toners can be marked as obsolete
 for the organization (usually the printer is broken
 or dismissed) by setting true to gift column.
