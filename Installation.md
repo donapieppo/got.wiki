@@ -1,10 +1,11 @@
 # Requirements
 
 first you must install [dm_unibo_common](https://github.com/donapieppo/dm_unibo_common) gem.
+It contains code common for my projects (menu, style, auth and user managements, dependencies...).
 
 # Clone
 
-Actually there are no versions, there's just the master branch.
+Got has only the master branch for now.
 
 ```bash
 git clone git@github.com:donapieppo/got.git
