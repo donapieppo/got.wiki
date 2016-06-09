@@ -1,3 +1,3 @@
-For details on installation see installation page.
+For details on installation see [installation page](Installation).
 
-For developers see database page.
+For developers see [database page](Database).
