@@ -1,4 +1,10 @@
+# Requirements
+
+first you must install [dm_unibo_common](https://github.com/donapieppo/dm_unibo_common) gem.
+
 # Clone
+
+Actually there are no versions, there's just the master branch.
 
 ```bash
 git clone git@github.com:donapieppo/got.git
