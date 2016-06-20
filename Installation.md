@@ -19,11 +19,15 @@ bundle install
 # Configuration
 
 ```bash
+cp doc/dm_unibo_common.yml config
 cp doc/got_example.rb config/initializers/got.rb
 ```
 
-change `config/initializers/got.rb` according to
+and change the two files according to
 your needs.
+They are different becouse `config/dm_unibo_common.yml`
+is usually shared with different projects while the other 
+is more specific to one single appication.
 
 # Database
 
