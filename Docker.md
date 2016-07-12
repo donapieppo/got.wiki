@@ -5,7 +5,12 @@ ruby 2.3, installs databases, copy the got project etc etc
 
     # git clone https://github.com/donapieppo/got.git
     # cd got
+    # vi Dockerfile # in order to set secret keys
     # docker build -t got .
+
+To open a shell and start the server
+
+    # docker run -i -t got /bin/bash
 
 
     
