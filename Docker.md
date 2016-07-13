@@ -12,19 +12,23 @@ password and secret keys.
     # docker build -t got .
     # docker run -i -t got 
 
-Now verify that `rails server -b 0.0.0.0` is running
+Now verify that `rails server -b 0.0.0.0` is running:
 
     # docker ps
 
 shoud return something like
 
     # CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
-    #3ee04824018e        got                 "/bin/bash"         3 minutes ago       Up 3 minutes        3000/tcp            small_blackwell
+    # 3ee04824018e        got                 "/bin/bash"         3 minutes ago       Up 3 minutes        3000/tcp            small_blackwell
 
-and with the right container id you should be able to find the
-ip address
+and with the right container id you should be able to find the ip address
 
     # docker inspect 3ee04824018e | grep IPAddr
+
+Now you can open your browser to `http://ipaddress:3000`
+
+
+    
 
 
 
