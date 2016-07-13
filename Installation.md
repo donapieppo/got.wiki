@@ -3,9 +3,6 @@
 Got is a project made in [ruby on rails](http://rubyonrails.org) with mysql database. 
 So you must have the 2.x ruby language and a mysql server.
 
-Then you must install [dm_unibo_common](https://github.com/donapieppo/dm_unibo_common) gem.
-It contains code common for my projects (menu, style, auth and user managements, dependencies...).
-
 # Clone
 
 Got has only the master branch for now.
