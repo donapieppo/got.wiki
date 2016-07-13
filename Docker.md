@@ -10,10 +10,22 @@ password and secret keys.
     # cd got
     # vi Dockerfile # in order to set secret keys
     # docker build -t got .
+    # docker run -i -t got 
 
-To open a shell and start the server
+Now verify that `rails server -b 0.0.0.0` is running
 
-    # docker run -i -t got /bin/bash
+    # docker ps
+
+shoud return something like
+
+    # CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+    #3ee04824018e        got                 "/bin/bash"         3 minutes ago       Up 3 minutes        3000/tcp            small_blackwell
+
+and with the right container id you should be able to find the
+ip address
+
+    # docker inspect 3ee04824018e | grep IPAddr
+
 
 
     
