@@ -23,7 +23,7 @@ shoud return something like
 
 and with the right container id you should be able to find the ip address
 
-    # docker inspect 3ee04824018e | grep IPAddr
+    # docker inspect got | grep IPAddr
 
 Now you can open your browser to `http://ipaddress:3000`
 
